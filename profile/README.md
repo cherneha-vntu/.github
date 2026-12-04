@@ -4,6 +4,8 @@ This organization was created specifically to host and organize my university la
 
 Here you will find solutions, assignments, and educational projects structured by academic disciplines.
 
+## Object-Oriented Programming
+
 ## Web Technologies
 
 - [**backend-api-lab5**](https://github.com/cherneha-vntu/backend-api-lab5) — Server-side development and API creation using PHP for the Web Technologies course.
