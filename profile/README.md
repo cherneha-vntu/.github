@@ -6,6 +6,12 @@ Here you will find solutions, assignments, and educational projects structured b
 
 ## Object-Oriented Programming
 
+- [**python-inheritance-pr5**](https://github.com/cherneha-vntu/python-inheritance-pr5) — Python programs demonstrating single inheritance, method overriding, and multiple class inheritance.
+- [**python-classes-objects-pr4**](https://github.com/cherneha-vntu/python-classes-objects-pr4) — Python program demonstrating basic object-oriented programming concepts through the creation of a dynamic vehicle class.
+- [**python-functions-files-pr3**](https://github.com/cherneha-vntu/python-functions-files-pr3) — Python programs demonstrating custom function creation, file read/write operations, and try-except exception handling mechanisms.
+- [**python-collections-pr2**](https://github.com/cherneha-vntu/python-collections-pr2) — Python programs demonstrating the creation, manipulation, and specific use cases of lists, tuples, and sets.
+- [**python-basics-pr1**](https://github.com/cherneha-vntu/python-basics-pr1) — Python programs demonstrating fundamental programming concepts including variable manipulation, conditionals, loops, and string slicing.
+
 ## Web Technologies
 
 - [**backend-api-lab5**](https://github.com/cherneha-vntu/backend-api-lab5) — Server-side development and API creation using PHP for the Web Technologies course.
